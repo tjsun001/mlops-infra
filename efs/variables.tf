@@ -1,0 +1,10 @@
+variable "project" { type = string }
+variable "env"     { type = string }
+
+variable "aws_region" {
+  type    = string
+  default = "us-east-1"
+}
+
+variable "tf_state_bucket" { type = string }
+variable "network_state_key" { type = string }

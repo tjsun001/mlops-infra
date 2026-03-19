@@ -1,0 +1,103 @@
+2026-01-28T15:44:19.610-0500 [INFO]  Terraform version: 1.13.3
+2026-01-28T15:44:19.610-0500 [DEBUG] using github.com/hashicorp/go-tfe v1.74.1
+2026-01-28T15:44:19.611-0500 [DEBUG] using github.com/hashicorp/hcl/v2 v2.24.0
+2026-01-28T15:44:19.611-0500 [DEBUG] using github.com/hashicorp/terraform-svchost v0.1.1
+2026-01-28T15:44:19.611-0500 [DEBUG] using github.com/zclconf/go-cty v1.16.3
+2026-01-28T15:44:19.611-0500 [INFO]  Go runtime version: go1.24.5
+2026-01-28T15:44:19.611-0500 [INFO]  CLI args: []string{"terraform", "plan"}
+2026-01-28T15:44:19.611-0500 [DEBUG] Attempting to open CLI config file: /Users/thurmansanders/.terraformrc
+2026-01-28T15:44:19.611-0500 [DEBUG] File doesn't exist, but doesn't need to. Ignoring.
+2026-01-28T15:44:19.611-0500 [DEBUG] ignoring non-existing provider search directory terraform.d/plugins
+2026-01-28T15:44:19.611-0500 [DEBUG] ignoring non-existing provider search directory /Users/thurmansanders/.terraform.d/plugins
+2026-01-28T15:44:19.611-0500 [DEBUG] ignoring non-existing provider search directory /Users/thurmansanders/Library/Application Support/io.terraform/plugins
+2026-01-28T15:44:19.611-0500 [DEBUG] ignoring non-existing provider search directory /Library/Application Support/io.terraform/plugins
+2026-01-28T15:44:19.615-0500 [INFO]  CLI command args: []string{"plan"}
+2026-01-28T15:44:21.789-0500 [DEBUG] checking for provisioner in "."
+2026-01-28T15:44:21.792-0500 [DEBUG] checking for provisioner in "/usr/local/bin"
+2026-01-28T15:44:21.810-0500 [INFO]  backend/local: starting Plan operation
+2026-01-28T15:44:21.836-0500 [DEBUG] created provider logger: level=debug
+2026-01-28T15:44:21.836-0500 [INFO]  provider: configuring client automatic mTLS
+2026-01-28T15:44:21.872-0500 [DEBUG] provider: starting plugin: path=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_amd64/terraform-provider-aws_v6.28.0_x5 args=[".terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_amd64/terraform-provider-aws_v6.28.0_x5"]
+2026-01-28T15:44:21.889-0500 [DEBUG] provider: plugin started: path=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_amd64/terraform-provider-aws_v6.28.0_x5 pid=60343
+2026-01-28T15:44:21.890-0500 [DEBUG] provider: waiting for RPC address: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_amd64/terraform-provider-aws_v6.28.0_x5
+2026-01-28T15:44:22.283-0500 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Starting github.com/hashicorp/terraform-provider-aws@6.28.0 (go1.25.5)...
+2026-01-28T15:44:22.284-0500 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Creating Terraform AWS Provider (SDKv2-style)...
+2026-01-28T15:44:22.523-0500 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Initializing Terraform AWS Provider (SDKv2-style)...
+2026-01-28T15:44:22.541-0500 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Creating Terraform AWS Provider (Framework-style)...
+2026-01-28T15:44:22.771-0500 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Initializing Terraform AWS Provider (Framework-style)...
+2026-01-28T15:44:22.780-0500 [INFO]  provider.terraform-provider-aws_v6.28.0_x5: configuring server automatic mTLS: timestamp=2026-01-28T15:44:22.777-0500
+2026-01-28T15:44:22.809-0500 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: plugin address: address=/var/folders/l2/3n3zr6714r39hrl_lyrg_08m0000gn/T/plugin302997212 network=unix timestamp=2026-01-28T15:44:22.809-0500
+2026-01-28T15:44:22.810-0500 [DEBUG] provider: using plugin: version=5
+2026-01-28T15:44:23.985-0500 [DEBUG] provider.stdio: received EOF, stopping recv loop: err="rpc error: code = Unavailable desc = error reading from server: EOF"
+2026-01-28T15:44:23.997-0500 [INFO]  provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_amd64/terraform-provider-aws_v6.28.0_x5 id=60343
+2026-01-28T15:44:23.997-0500 [DEBUG] provider: plugin exited
+2026-01-28T15:44:24.002-0500 [DEBUG] Building and walking validate graph
+2026-01-28T15:44:24.006-0500 [DEBUG] ProviderTransformer: "data.aws_availability_zones.available" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-01-28T15:44:24.007-0500 [DEBUG] ProviderTransformer: "aws_route_table_association.private_a" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-01-28T15:44:24.007-0500 [DEBUG] ProviderTransformer: "aws_route_table_association.public_a" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-01-28T15:44:24.007-0500 [DEBUG] ProviderTransformer: "aws_vpc.this" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-01-28T15:44:24.007-0500 [DEBUG] ProviderTransformer: "aws_route.private_default_via_nat" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-01-28T15:44:24.007-0500 [DEBUG] ProviderTransformer: "aws_subnet.private_a" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-01-28T15:44:24.007-0500 [DEBUG] ProviderTransformer: "aws_route_table.public" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-01-28T15:44:24.007-0500 [DEBUG] ProviderTransformer: "aws_subnet.public_a" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-01-28T15:44:24.007-0500 [DEBUG] ProviderTransformer: "aws_internet_gateway.this" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-01-28T15:44:24.007-0500 [DEBUG] ProviderTransformer: "aws_route_table_association.public_b" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-01-28T15:44:24.007-0500 [DEBUG] ProviderTransformer: "aws_subnet.public_b" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-01-28T15:44:24.007-0500 [DEBUG] ProviderTransformer: "aws_route_table.private" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-01-28T15:44:24.007-0500 [DEBUG] ProviderTransformer: "aws_route.public_internet" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-01-28T15:44:24.007-0500 [DEBUG] ProviderTransformer: "aws_subnet.private_b" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-01-28T15:44:24.007-0500 [DEBUG] ProviderTransformer: "aws_eip.nat" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-01-28T15:44:24.007-0500 [DEBUG] ProviderTransformer: "aws_nat_gateway.this" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-01-28T15:44:24.007-0500 [DEBUG] ProviderTransformer: "aws_route_table_association.private_b" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-01-28T15:44:24.009-0500 [DEBUG] ReferenceTransformer: "aws_route_table.public" references: [local.tags (expand) var.project_name aws_vpc.this]
+2026-01-28T15:44:24.009-0500 [DEBUG] ReferenceTransformer: "aws_route.public_internet" references: [aws_internet_gateway.this aws_route_table.public]
+2026-01-28T15:44:24.009-0500 [DEBUG] ReferenceTransformer: "aws_subnet.private_b" references: [local.az_b (expand) local.tags (expand) var.project_name aws_vpc.this var.private_subnet_cidr_b]
+2026-01-28T15:44:24.009-0500 [DEBUG] ReferenceTransformer: "var.vpc_cidr" references: []
+2026-01-28T15:44:24.009-0500 [DEBUG] ReferenceTransformer: "var.private_subnet_cidr_b" references: []
+2026-01-28T15:44:24.009-0500 [DEBUG] ReferenceTransformer: "aws_subnet.public_a" references: [var.public_subnet_cidr_a local.az_a (expand) local.tags (expand) var.project_name aws_vpc.this]
+2026-01-28T15:44:24.009-0500 [DEBUG] ReferenceTransformer: "var.public_subnet_cidr_b" references: []
+2026-01-28T15:44:24.009-0500 [DEBUG] ReferenceTransformer: "output.igw_id (expand)" references: [aws_internet_gateway.this]
+2026-01-28T15:44:24.009-0500 [DEBUG] ReferenceTransformer: "output.public_route_table_id (expand)" references: [aws_route_table.public]
+2026-01-28T15:44:24.009-0500 [DEBUG] ReferenceTransformer: "local.tags (expand)" references: [var.project_name var.extra_tags]
+2026-01-28T15:44:24.009-0500 [DEBUG] ReferenceTransformer: "output.nat_gateway_id (expand)" references: [aws_nat_gateway.this]
+2026-01-28T15:44:24.009-0500 [DEBUG] ReferenceTransformer: "output.public_subnet_ids (expand)" references: [aws_subnet.public_a aws_subnet.public_b]
+2026-01-28T15:44:24.009-0500 [DEBUG] ReferenceTransformer: "output.private_subnet_ids (expand)" references: [aws_subnet.private_a aws_subnet.private_b]
+2026-01-28T15:44:24.010-0500 [DEBUG] ReferenceTransformer: "aws_eip.nat" references: [var.enable_nat local.tags (expand) var.project_name]
+2026-01-28T15:44:24.010-0500 [DEBUG] ReferenceTransformer: "aws_nat_gateway.this" references: [aws_internet_gateway.this var.enable_nat local.tags (expand) var.project_name aws_eip.nat aws_subnet.public_a]
+2026-01-28T15:44:24.010-0500 [DEBUG] ReferenceTransformer: "aws_subnet.private_a" references: [var.private_subnet_cidr_a local.az_a (expand) local.tags (expand) var.project_name aws_vpc.this]
+2026-01-28T15:44:24.010-0500 [DEBUG] ReferenceTransformer: "var.project_name" references: []
+2026-01-28T15:44:24.010-0500 [DEBUG] ReferenceTransformer: "aws_internet_gateway.this" references: [local.tags (expand) var.project_name aws_vpc.this]
+2026-01-28T15:44:24.010-0500 [DEBUG] ReferenceTransformer: "aws_subnet.public_b" references: [var.public_subnet_cidr_b local.az_b (expand) local.tags (expand) var.project_name aws_vpc.this]
+2026-01-28T15:44:24.010-0500 [DEBUG] ReferenceTransformer: "aws_route_table_association.public_b" references: [aws_route_table.public aws_subnet.public_b]
+2026-01-28T15:44:24.010-0500 [DEBUG] ReferenceTransformer: "aws_route_table_association.public_a" references: [aws_route_table.public aws_subnet.public_a]
+2026-01-28T15:44:24.010-0500 [DEBUG] ReferenceTransformer: "aws_route_table_association.private_b" references: [aws_route_table.private aws_subnet.private_b]
+2026-01-28T15:44:24.010-0500 [DEBUG] ReferenceTransformer: "data.aws_availability_zones.available" references: []
+2026-01-28T15:44:24.010-0500 [DEBUG] ReferenceTransformer: "local.az_a (expand)" references: [data.aws_availability_zones.available]
+2026-01-28T15:44:24.010-0500 [DEBUG] ReferenceTransformer: "provider[\"registry.terraform.io/hashicorp/aws\"]" references: [var.aws_region]
+2026-01-28T15:44:24.010-0500 [DEBUG] ReferenceTransformer: "aws_vpc.this" references: [local.tags (expand) var.project_name var.vpc_cidr]
+2026-01-28T15:44:24.010-0500 [DEBUG] ReferenceTransformer: "aws_route.private_default_via_nat" references: [var.enable_nat aws_route_table.private aws_nat_gateway.this]
+2026-01-28T15:44:24.010-0500 [DEBUG] ReferenceTransformer: "var.public_subnet_cidr_a" references: []
+2026-01-28T15:44:24.010-0500 [DEBUG] ReferenceTransformer: "var.extra_tags" references: []
+2026-01-28T15:44:24.010-0500 [DEBUG] ReferenceTransformer: "local.az_b (expand)" references: [data.aws_availability_zones.available]
+2026-01-28T15:44:24.010-0500 [DEBUG] ReferenceTransformer: "output.private_route_table_id (expand)" references: [aws_route_table.private]
+2026-01-28T15:44:24.010-0500 [DEBUG] ReferenceTransformer: "output.vpc_id (expand)" references: [aws_vpc.this]
+2026-01-28T15:44:24.010-0500 [DEBUG] ReferenceTransformer: "aws_route_table_association.private_a" references: [aws_route_table.private aws_subnet.private_a]
+2026-01-28T15:44:24.010-0500 [DEBUG] ReferenceTransformer: "aws_route_table.private" references: [local.tags (expand) var.project_name aws_vpc.this]
+2026-01-28T15:44:24.010-0500 [DEBUG] ReferenceTransformer: "var.aws_region" references: []
+2026-01-28T15:44:24.010-0500 [DEBUG] ReferenceTransformer: "var.private_subnet_cidr_a" references: []
+2026-01-28T15:44:24.010-0500 [DEBUG] ReferenceTransformer: "var.enable_nat" references: []
+2026-01-28T15:44:24.013-0500 [DEBUG] Starting graph walk: walkValidate
+2026-01-28T15:44:24.028-0500 [DEBUG] created provider logger: level=debug
+2026-01-28T15:44:24.028-0500 [INFO]  provider: configuring client automatic mTLS
+2026-01-28T15:44:24.038-0500 [DEBUG] provider: starting plugin: path=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_amd64/terraform-provider-aws_v6.28.0_x5 args=[".terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_amd64/terraform-provider-aws_v6.28.0_x5"]
+2026-01-28T15:44:24.049-0500 [DEBUG] provider: plugin started: path=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_amd64/terraform-provider-aws_v6.28.0_x5 pid=60344
+2026-01-28T15:44:24.050-0500 [DEBUG] provider: waiting for RPC address: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_amd64/terraform-provider-aws_v6.28.0_x5
+2026-01-28T15:44:24.241-0500 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Starting github.com/hashicorp/terraform-provider-aws@6.28.0 (go1.25.5)...
+2026-01-28T15:44:24.241-0500 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Creating Terraform AWS Provider (SDKv2-style)...
+2026-01-28T15:44:24.265-0500 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Initializing Terraform AWS Provider (SDKv2-style)...
+2026-01-28T15:44:24.274-0500 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: assertion failed [arm_interval().contains(address)]: code fragment does not contain the given arm address
+2026-01-28T15:44:24.274-0500 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: (CodeFragmentMetadata.cpp:53 instruction_extents_for_arm_address)
+2026-01-28T15:45:24.054-0500 [ERROR] vertex "provider[\"registry.terraform.io/hashicorp/aws\"]" error: timeout while waiting for plugin to start
+2026-01-28T15:45:24.059-0500 [WARN]  provider: plugin failed to exit gracefully
+2026-01-28T15:45:24.060-0500 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5:  
+2026-01-28T15:45:24.060-0500 [ERROR] provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_amd64/terraform-provider-aws_v6.28.0_x5 id=60344 error="signal: killed"

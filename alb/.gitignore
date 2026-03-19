@@ -1,0 +1,14 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Plans
+*.tfplan
+
+# Logs
+tf-debug.log
+
+# OS
+.DS_Store

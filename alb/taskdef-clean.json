@@ -1,0 +1,59 @@
+{
+  "containerDefinitions": [
+    {
+      "name": "product-service",
+      "image": "080967118593.dkr.ecr.us-east-1.amazonaws.com/product-service:prod-20260129-1852",
+      "cpu": 0,
+      "portMappings": [
+        {
+          "containerPort": 5050,
+          "hostPort": 5050,
+          "protocol": "tcp"
+        }
+      ],
+      "essential": true,
+      "environment": [
+        {
+          "name": "SPRING_DATASOURCE_USERNAME",
+          "value": "postgres"
+        },
+        {
+          "name": "SPRING_DATASOURCE_URL",
+          "value": "jdbc:postgresql://10.0.11.113:5432/jfs"
+        },
+        {
+          "name": "SPRING_PROFILES_ACTIVE",
+          "value": "aws"
+        }
+      ],
+      "mountPoints": [],
+      "volumesFrom": [],
+      "secrets": [
+        {
+          "name": "SPRING_DATASOURCE_PASSWORD",
+          "valueFrom": "/mlops-poc/dev/product-service/SPRING_DATASOURCE_PASSWORD"
+        }
+      ],
+      "logConfiguration": {
+        "logDriver": "awslogs",
+        "options": {
+          "awslogs-group": "/ecs/mlops-poc-dev",
+          "awslogs-region": "us-east-1",
+          "awslogs-stream-prefix": "product-service"
+        }
+      },
+      "systemControls": []
+    }
+  ],
+  "family": "mlops-poc-dev-product-service",
+  "taskRoleArn": "arn:aws:iam::080967118593:role/mlops-poc-dev-ecs-task-role",
+  "executionRoleArn": "arn:aws:iam::080967118593:role/mlops-poc-dev-ecs-task-exec-role",
+  "networkMode": "awsvpc",
+  "volumes": [],
+  "placementConstraints": [],
+  "requiresCompatibilities": [
+    "FARGATE"
+  ],
+  "cpu": "512",
+  "memory": "1024"
+}
